@@ -43,10 +43,6 @@
 ### Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/SatvikPraveen/Nextjs-Ecommerce.git
-cd Nextjs-Ecommerce
-
 # Install dependencies
 npm install
 
